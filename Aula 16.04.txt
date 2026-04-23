@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Lívia</title>
+</head>
+<body>
+
+</H1>Lívia</H1>
+<P> sou uma pessoa </P>
+
+</body>
+</html>
+
+<hr> 
+<h2> <b> Vida acadêmica <b> </h2> 
+<p> No ano de 2022, iniciei a minha graduação no curso de Cinema e audiovisual, a qual concluí no ano passado; 2025. <p>
+<br> Dentro desta formação, realizei oficinais como a de vídeo performance e cineclube. Me aprofundei como figurinista e realizei o curso <i> Styling, produção de moda e figurino <i> <br>
+<p> A linguagem <i> Python <i> é uma forma de programar conhecida por ser mais simples e fácil de utilizar. Mesmo assim, pode realizar funções como: criar sites e até mesmo criar jogos mais simples. <p>
+<br> Meu nível de conhecimento da linguagem Python é boa, não tive dificuldade em absorvê-la, mas considerando que eu pouco me lembro do que fora estudado no módulo passado, fica meio vago esse <i> nível de conhecimento <i>
+<p>  Neste módulo temos estudado a linguagem JavaScript que é usada principalmente para deixar sites mais interativos, com animações e ações ao clicar. Outra linguagem é a C# que é usada para criar sistemas, aplicativos e jogos. Por fim, estudamos também C++, que é mais avançada e usada para programas que precisam ser rápidos, como jogos e softwares mais complexos. <p>
+<br> Quanto ao meu nível de conhecimento, pouco entendo destas linguagens, elas são um tanto mais complexas de absorver; pelo menos para mim. <br>
+
